@@ -1,4 +1,4 @@
-# RoomieSplit
+# RoomieSplit 2 
 
 RoomieSplit is a cross-platform mobile application designed to help roommates track and split shared household expenses. The application automates debt calculations and simplifies settlements directly between members.
 
